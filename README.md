@@ -87,6 +87,6 @@ A multi-agent recommendation application built with CrewAI, FastAPI, Pydantic v2
 
 ## 📬 Connect With Me
 
-* **LinkedIn**: [Hemanth Venkata Satya Sai Makinedi](https://www.linkedin.com/in/hemanth-venkata-satya-sai-makinedi-784583417)
+* **LinkedIn**: [Hemanth Venkata Satya Sai Makinedi](https://www.linkedin.com/in/hemanthmakinedi/)
 * **Email**: `hemanthmakinedi143@gmail.com`
 * **GitHub**: [HemanthMakinedi](https://github.com/HemanthMakinedi)
