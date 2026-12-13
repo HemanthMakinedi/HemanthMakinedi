@@ -58,9 +58,9 @@ A custom RAG pipeline built with LangChain exploring advanced chunking strategie
 * Integrates BM25 lexical search with open-source vector databases.
 * Evaluates retrieval accuracy, context precision, and generation relevancy using the RAGAS framework.
 
-### 🧭 Travel Recommendation Agentic System
-A multi-agent recommendation application built with CrewAI:
-* Features specialized collaborative AI agents that parse travel preferences, analyze destination constraints, and generate customized itineraries.
+### 🧭 [IntelliTravel – Multi-Agent Travel Recommendation System](https://github.com/HemanthMakinedi/IntelliTravel)
+A multi-agent recommendation application built with CrewAI, FastAPI, Pydantic v2, React, and TypeScript:
+* Orchestrates **7 specialized CrewAI agents** across destination research, itemized budget planning, day-by-day timelines, and feasibility review—backed by Docker Compose, CI checks, and a zero-cost demo mode (`/api/travel/sample`).
 
 ---
 
