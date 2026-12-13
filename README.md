@@ -1,92 +1,75 @@
 # Hi, I'm Hemanth Venkata Satya Sai Makinedi 👋
 
-Computer Science & Engineering graduate and **AI Intern** passionate about building practical AI-powered applications, Generative AI systems, RAG architecture, and scalable backend infrastructure.
+**AI Intern | Aspiring Full Stack AI Engineer**
+
+I build practical AI applications and backend systems, with a focus on Generative AI, RAG, LLM application engineering, evaluation, and cloud integrations.
+
+[LinkedIn](https://www.linkedin.com/in/hemanthmakinedi/) · [Email](mailto:hemanthmakinedi@gmail.com)
 
 ---
 
-## 💡 About Me
+## About Me
 
-* **Focus Areas**: Generative AI, Retrieval-Augmented Generation (RAG), LLM Application Engineering, Backend Systems, and Cloud Architectures.
-* **Current Work**: Working as an AI Intern building and evaluating AI solutions, LLM orchestration pipelines, and cloud contact center integration tools.
-* **Background**: B.Tech in Computer Science & Engineering with research publications in computer vision and real-time monitoring applications.
+- Currently working as an **AI Intern at Emscale**, contributing to AI solutions and cloud contact-center integration workflows.
+- Worked on Genesys Cloud and Amazon Connect flow creation, testing, and bidirectional flow migration.
+- Interested in building reliable, observable, and useful AI-powered applications.
+- B.Tech in Computer Science & Engineering, Sri Vasavi Engineering College (2021–2025).
 
----
+## Tech Stack
 
-## 🛠️ Tech Stack
+| Area | Technologies |
+|---|---|
+| Languages | Python, Java, C, C++, SQL, JavaScript, TypeScript |
+| Backend & Web | FastAPI, REST APIs, PostgreSQL, React |
+| GenAI & RAG | RAG, hybrid retrieval, LangChain, LangGraph, CrewAI, prompt engineering, AI evaluation, MCP |
+| AI & ML | Machine Learning, Deep Learning, Computer Vision, CNNs |
+| Cloud & Infrastructure | AWS, Amazon Bedrock, Amazon Connect, Amazon Lex, S3, EC2, CloudWatch, Lambda, Genesys Cloud, Docker |
+| Tools | Git, GitHub, VS Code, Postman |
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | Python, Java, C, C++, SQL |
-| **Backend & Web** | FastAPI, REST APIs, PostgreSQL, React, TypeScript |
-| **GenAI & RAG** | RAG Architecture, Hybrid Retrieval, LangChain, LangGraph, CrewAI, Prompt Engineering, AI Evals, MCP |
-| **AI & Machine Learning** | Machine Learning, Deep Learning, Computer Vision, CNNs, HuggingFace Transformers |
-| **Cloud & Infrastructure** | AWS (Amazon Bedrock, Amazon Connect, Amazon Lex, Amazon S3, Amazon EC2, Amazon CloudWatch, AWS Lambda), Genesys Cloud, Docker |
-| **Developer Tools** | Git, GitHub, VS Code, Postman |
+## Featured Projects
 
----
+### AI Engineering Systems: Operate → Evaluate → Optimize
 
-## 📁 Featured Projects
+A set of three projects exploring different parts of the AI application lifecycle.
 
-### 🏗️ AI Engineering Systems Triad (Operate → Evaluate → Optimize)
+1. **[LLMOps Platform](https://github.com/HemanthMakinedi/llmops-platform)**  
+   A FastAPI-based LLM gateway with request tracing, provider integration, retry handling, secret redaction, usage and cost tracking, and observability with Prometheus and Grafana.
 
-| Stage | Platform | Focus & Verified Highlights |
-| :--- | :--- | :--- |
-| **1. Operate AI Systems** | **[LLMOps Platform](https://github.com/HemanthMakinedi/llmops-platform)** | Provider-independent FastAPI LLM Gateway with `request_id`/`trace_id` correlation, pooled HTTPX connections, jittered retry backoff, recursive secret redaction, SQL-aggregated `P50`/`P95`/`P99` monitoring, versioned cost tracking (`cache_cost_saved` on Redis hits), OpenTelemetry, Prometheus, & Grafana (`78` tests, `94%` cov). |
-| **2. Evaluate AI Systems** | **[Agent Evaluation Platform](https://github.com/HemanthMakinedi/agent-evaluation-platform)** | Full-lifecycle AI Agent Evaluation studio with immutable chronological trace replay, side-by-side `RuleBased`/`DeepEval`/`RAGAS` scoring (`mock` & `live` modes), 5-category hallucination analytics, `v1` vs `v2` regression deltas, versioned benchmarks, & Human Review overrides (`41` tests, `94%` cov). |
-| **3. Optimize AI Systems** | **[AI Auto-Routing Platform](https://github.com/HemanthMakinedi/ai-auto-routing-platform)** | Explainable query complexity classifier (`simple`/`medium`/`complex`) + `RuleBased`/`Scoring`/`Hybrid` routers across `small`/`medium`/`large` tiers, observational **Shadow Routing**, tier-escalation fallbacks, A/B Experiment Lab, & `100`/`500`/`1000`-request offline simulation vs `always_large_model` (`33` tests, `95%` cov). |
+2. **[Agent Evaluation Platform](https://github.com/HemanthMakinedi/agent-evaluation-platform)**  
+   An evaluation workspace for reviewing agent traces, comparing evaluation methods, analyzing hallucination signals, and tracking benchmark results. Its current benchmark runner uses simulated runs or caller-supplied results; it does not execute arbitrary external agents.
 
-### 🤖 [IntelliRetrieve – Hybrid RAG Document Assistant](https://github.com/HemanthMakinedi/IntelliRetrieve)
-An enterprise-style, full-stack RAG application featuring dual lexical and dense vector search:
-* **Core Pipeline**: PDF/DOCX/TXT/MD document parsing, `RecursiveCharacterTextSplitter` metadata chunking, `SentenceTransformers` embeddings (`all-MiniLM-L6-v2`), ChromaDB vector store, and `RankBM25Okapi` keyword search.
-* **Hybrid Fusion & Reranking**: Combines BM25 and vector search using Reciprocal Rank Fusion ($k=60$) and Min-Max score normalization with optional Cross-Encoder reranking (`ms-marco-MiniLM-L-6-v2`).
-* **LLM & Citations**: Connects to Google Gemini (via OpenAI-compatible API) or OpenAI, producing grounded answers with verified source citations (`Document · Page X`) and collapsible retrieval latency diagnostics.
-* **Dashboard & Benchmark**: Built with FastAPI backend, React + TypeScript frontend (Dark/Light theme toggle), and automated RAGAS benchmark evaluation.
+3. **[AI Auto-Routing Platform](https://github.com/HemanthMakinedi/ai-auto-routing-platform)**  
+   An explainable query-routing system using feature-based heuristics and configurable routing strategies, with shadow routing, experiments, and synthetic offline simulations.
 
-### 👁️ [Driver Drowsiness Detection System](https://github.com/HemanthMakinedi/driver-drowsiness-detection)
-A real-time computer vision system built as a B.Tech team project:
-* Utilizes Haar Cascade classifiers for facial and eye region tracking.
-* Employs a CNN-based deep learning classification model to detect eye closure and alert drivers in real time.
-* Published research paper in *International Research Journal of Engineering and Technology (IRJET)*.
+### [IntelliRetrieve – Hybrid RAG Document Assistant](https://github.com/HemanthMakinedi/IntelliRetrieve)
 
-### 🔒 Online Exam Proctoring System
-A browser-based automated proctoring application:
-* Leverages computer vision models for multi-face detection, gaze aversion tracking, and tab-switch monitoring.
-* Published research paper in *International Journal of Innovative Science and Research Technology (IJISRT)*.
+A full-stack document question-answering application combining BM25 keyword retrieval and vector search, with Reciprocal Rank Fusion, optional reranking, and source-aware answers. Built with FastAPI, React, TypeScript, and ChromaDB.
 
-### ⚡ Hybrid RAG Application Engine
-A custom RAG pipeline built with LangChain exploring advanced chunking strategies:
-* Integrates BM25 lexical search with open-source vector databases.
-* Evaluates retrieval accuracy, context precision, and generation relevancy using the RAGAS framework.
+### [IntelliTravel – Multi-Agent Travel Recommendation System](https://github.com/HemanthMakinedi/IntelliTravel)
 
-### 🧭 [IntelliTravel – Multi-Agent Travel Recommendation System](https://github.com/HemanthMakinedi/IntelliTravel)
-A multi-agent recommendation application built with CrewAI, FastAPI, Pydantic v2, React, and TypeScript:
-* Orchestrates **7 specialized CrewAI agents** across destination research, itemized budget planning, day-by-day timelines, and feasibility review—backed by Docker Compose, CI checks, and a zero-cost demo mode (`/api/travel/sample`).
+A travel-planning application built with CrewAI, FastAPI, Pydantic, React, and TypeScript. It coordinates specialized agents for destination research, budget planning, itinerary creation, and feasibility review.
 
----
+### [Driver Drowsiness Detection](https://github.com/HemanthMakinedi/driver-drowsiness-detection)
 
-## 🎯 AI & RAG Focus Areas
+A B.Tech team project using Haar Cascade-based face and eye detection with a CNN eye-state classifier to identify drowsiness and trigger an alert.
 
-* **Hybrid Retrieval Architecture**: Blending exact BM25 keyword matching with dense vector semantics via Reciprocal Rank Fusion (RRF).
-* **LLM Orchestration & Agents**: Building structured multi-agent workflows using CrewAI and LangGraph.
-* **AI Evaluation Frameworks**: Evaluating context precision, recall, faithfulness, and relevancy using RAGAS.
-* **Cloud-Native AI Backend Integration**: Deploying LLM services, vector indexing, and serverless functions on AWS.
+### Online Exam Proctoring System
+
+A browser-based academic project exploring automated proctoring features such as multi-face detection, gaze monitoring, and tab-switch detection.
+
+## Current Learning & Interests
+
+- Building and evaluating production-minded LLM applications
+- Improving RAG retrieval quality and evaluation
+- Learning agent orchestration and workflow design
+- Backend engineering, API reliability, and cloud deployment
+
+## Certifications & Publications
+
+- Oracle Cloud Infrastructure Certified Architect Associate
+- Microsoft Azure Fundamentals (AZ-900)
+- “Driver Drowsiness Detection using Deep Learning” — *International Research Journal of Engineering and Technology (IRJET)*, December 2023
+- “Online Exam Proctoring System” — *International Journal of Innovative Science and Research Technology (IJISRT)*, April 2025
 
 ---
 
-## 📜 Certifications & Publications
-
-### Certifications
-* **Oracle Cloud Infrastructure Certified Architect Associate**
-* **Microsoft Azure Fundamentals (AZ-900)**
-
-### Academic Publications
-* **"Driver Drowsiness Detection using Deep Learning"** — *International Research Journal of Engineering and Technology (IRJET)*, Dec 2023.
-* **"Online Exam Proctoring System"** — *International Journal of Innovative Science and Research Technology (IJISRT)*, Apr 2025.
-
----
-
-## 📬 Connect With Me
-
-* **LinkedIn**: [Hemanth Venkata Satya Sai Makinedi](https://www.linkedin.com/in/hemanthmakinedi/)
-* **Email**: `hemanthmakinedi@gmail.com`
-* **GitHub**: [HemanthMakinedi](https://github.com/HemanthMakinedi)
