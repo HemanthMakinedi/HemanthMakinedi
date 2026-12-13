@@ -27,6 +27,14 @@ Computer Science & Engineering graduate and **AI Intern** passionate about build
 
 ## 📁 Featured Projects
 
+### 🏗️ AI Engineering Systems Triad (Operate → Evaluate → Optimize)
+
+| Stage | Platform | Focus & Verified Highlights |
+| :--- | :--- | :--- |
+| **1. Operate AI Systems** | **[LLMOps Platform](https://github.com/HemanthMakinedi/llmops-platform)** | Provider-independent FastAPI LLM Gateway with `request_id`/`trace_id` correlation, pooled HTTPX connections, jittered retry backoff, recursive secret redaction, SQL-aggregated `P50`/`P95`/`P99` monitoring, versioned cost tracking (`cache_cost_saved` on Redis hits), OpenTelemetry, Prometheus, & Grafana (`78` tests, `94%` cov). |
+| **2. Evaluate AI Systems** | **[Agent Evaluation Platform](https://github.com/HemanthMakinedi/agent-evaluation-platform)** | Full-lifecycle AI Agent Evaluation studio with immutable chronological trace replay, side-by-side `RuleBased`/`DeepEval`/`RAGAS` scoring (`mock` & `live` modes), 5-category hallucination analytics, `v1` vs `v2` regression deltas, versioned benchmarks, & Human Review overrides (`41` tests, `94%` cov). |
+| **3. Optimize AI Systems** | **[AI Auto-Routing Platform](https://github.com/HemanthMakinedi/ai-auto-routing-platform)** | Explainable query complexity classifier (`simple`/`medium`/`complex`) + `RuleBased`/`Scoring`/`Hybrid` routers across `small`/`medium`/`large` tiers, observational **Shadow Routing**, tier-escalation fallbacks, A/B Experiment Lab, & `100`/`500`/`1000`-request offline simulation vs `always_large_model` (`33` tests, `95%` cov). |
+
 ### 🤖 [IntelliRetrieve – Hybrid RAG Document Assistant](https://github.com/HemanthMakinedi/IntelliRetrieve)
 An enterprise-style, full-stack RAG application featuring dual lexical and dense vector search:
 * **Core Pipeline**: PDF/DOCX/TXT/MD document parsing, `RecursiveCharacterTextSplitter` metadata chunking, `SentenceTransformers` embeddings (`all-MiniLM-L6-v2`), ChromaDB vector store, and `RankBM25Okapi` keyword search.
